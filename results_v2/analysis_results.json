@@ -1,0 +1,122 @@
+{
+  "data": {
+    "n_samples": 3294,
+    "n_features": 23,
+    "severe_rate": 0.21250758955676988,
+    "n_severe": 700,
+    "excluded_proxy_vars": [
+      "con16(요양기간)",
+      "G001001(건강회복)",
+      "G002001(통증횟수)",
+      "G003001(통증방해)",
+      "G005001(현재건강)",
+      "B003001(의료기관선정)",
+      "B007001(의사설명)",
+      "B008001(치료적정)"
+    ]
+  },
+  "model_performance": {
+    "xgboost_mean_auc": 0.7733591318108245,
+    "xgboost_mean_ap": 0.5252345821029273,
+    "logistic_mean_auc": 0.6410528807679923,
+    "xgboost_improvement": 0.13230625104283222
+  },
+  "top_features": [
+    {
+      "rank": 1,
+      "name": "입사연도",
+      "col": "C001001",
+      "mean_abs_shap": 0.6243230130606866
+    },
+    {
+      "rank": 2,
+      "name": "상해부위",
+      "col": "injurypart",
+      "mean_abs_shap": 0.49156322009506453
+    },
+    {
+      "rank": 3,
+      "name": "산업분류",
+      "col": "C002002",
+      "mean_abs_shap": 0.3521543497804414
+    },
+    {
+      "rank": 4,
+      "name": "상해종류",
+      "col": "injurytype",
+      "mean_abs_shap": 0.3353003269780768
+    },
+    {
+      "rank": 5,
+      "name": "종사상지위",
+      "col": "C005001",
+      "mean_abs_shap": 0.2335351314677197
+    },
+    {
+      "rank": 6,
+      "name": "수술여부",
+      "col": "B004001",
+      "mean_abs_shap": 0.20409773144504256
+    },
+    {
+      "rank": 7,
+      "name": "응급처치여부",
+      "col": "B001001",
+      "mean_abs_shap": 0.11554448147682986
+    },
+    {
+      "rank": 8,
+      "name": "최종학력",
+      "col": "edu",
+      "mean_abs_shap": 0.11128552548334746
+    },
+    {
+      "rank": 9,
+      "name": "직업분류",
+      "col": "C003002",
+      "mean_abs_shap": 0.10543203544910501
+    },
+    {
+      "rank": 10,
+      "name": "연령대",
+      "col": "age4",
+      "mean_abs_shap": 0.10378166281964755
+    },
+    {
+      "rank": 11,
+      "name": "누진퇴직금제공",
+      "col": "C012003",
+      "mean_abs_shap": 0.10028640297903305
+    },
+    {
+      "rank": 12,
+      "name": "이송소요시간",
+      "col": "B002006",
+      "mean_abs_shap": 0.09300798521468061
+    },
+    {
+      "rank": 13,
+      "name": "일자리종류",
+      "col": "C007001",
+      "mean_abs_shap": 0.08749460571036466
+    },
+    {
+      "rank": 14,
+      "name": "성별",
+      "col": "gender",
+      "mean_abs_shap": 0.06617193929413026
+    },
+    {
+      "rank": 15,
+      "name": "법정퇴직금제공",
+      "col": "C012001",
+      "mean_abs_shap": 0.06571184486213028
+    }
+  ],
+  "risk_group_severe_rate": {
+    "Low": 0.0,
+    "Mid-Low": 0.018226002430133656,
+    "Mid-High": 0.15674362089914945,
+    "High": 0.6747572815533981
+  }
+}
